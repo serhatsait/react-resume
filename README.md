@@ -4,6 +4,9 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 
 ## Available Scripts
 
+Projenin çalışması için önce `nvm use 20` komutunu çalıştırarak doğru Node sürümünü kullanın. Ardından, proje dizininde aşağıdaki komutları çalıştırabilirsiniz:
+### `node sine.js`
+
 In the project directory, you can run:
 
 ### `npm start`
